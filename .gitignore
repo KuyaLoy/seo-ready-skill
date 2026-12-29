@@ -1,0 +1,18 @@
+# Private, per machine or per project: never committed
+/handoff.md
+/ai-handoff-summary.md
+/tasks/
+.claude/settings.local.json
+.env
+.env.*
+
+# Client data: crawls, facts and SEO sheets belong in the project's own notes
+/facts.json
+/seo-*/
+*.xlsx
+
+# Generated
+__pycache__/
+*.zip
+.DS_Store
+Thumbs.db
