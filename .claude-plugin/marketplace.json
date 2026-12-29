@@ -1,0 +1,13 @@
+{
+  "name": "seo-ready",
+  "owner": { "name": "KuyaLoy", "url": "https://github.com/KuyaLoy" },
+  "description": "The seo-ready plugin: a site's technical SEO built in and checked before go-live, and an SEO team's sheet put in exactly as given.",
+  "plugins": [
+    {
+      "name": "seo-ready",
+      "source": "./",
+      "description": "Developer-side SEO, AEO, GEO and AIO: build rules, a read-only site check before go-live, and SEO audit sheets sorted and proven.",
+      "category": "development"
+    }
+  ]
+}

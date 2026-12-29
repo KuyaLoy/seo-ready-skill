@@ -1,0 +1,10 @@
+{
+  "name": "seo-ready",
+  "version": "0.1.0",
+  "description": "The developer's side of SEO, AEO, GEO and AIO: rules while building, a read-only check of the whole site before go-live (draft text, wrong facts, crawling, redirects, schema, links, images, tracking), and an SEO team's audit sheet sorted, put in exactly as given and proven.",
+  "author": { "name": "KuyaLoy", "url": "https://github.com/KuyaLoy" },
+  "homepage": "https://github.com/KuyaLoy/seo-ready-skill",
+  "repository": "https://github.com/KuyaLoy/seo-ready-skill",
+  "license": "MIT",
+  "keywords": ["seo", "aeo", "geo", "aio", "technical-seo", "schema", "audit", "go-live", "wordpress", "workflow"]
+}

@@ -1,0 +1,28 @@
+{
+  "_read_me": "Example values. Confirm each one with the client, then fill \"confirmed\". Keep the real file in private notes.",
+  "confirmed": "",
+  "brand": "Example Clinic",
+  "brand_names": ["Example Clinic", "Example"],
+  "legal_name": "Example Holdings Pty Ltd",
+  "business_number": "12 345 678 901",
+  "country_code": "61",
+  "phones": [{ "number": "02 9000 0000", "label": "main" }],
+  "emails": ["hello@example.com"],
+  "address": { "street": "10 Sample Street", "locality": "Sampletown", "region": "NSW", "postcode": "2000" },
+  "hours": { "opens": "08:00", "closes": "18:00", "last_arrival": "5:30pm" },
+  "other_times": [],
+  "prices": [{ "amount": "$250", "what": "visit" }],
+  "places": ["Sampletown", "Otherville"],
+  "services": [
+    { "name": "Eye test", "status": "open", "pages": ["/eye-test/"], "time": "20 to 25 minutes" },
+    { "name": "Hearing test", "status": "planned", "pages": ["/hearing-test/"] }
+  ],
+  "authors": [{ "name": "Alex Sample" }],
+  "agency_names": ["Sample Agency"],
+  "outside_contacts": [{ "name": "Advice line", "number": "1800 000 111", "checked": "2026-01-05" }],
+  "banned_phrases": [{ "text": "until 6pm", "why": "last arrival is 5:30pm" }],
+  "retired_pages": ["/old/"],
+  "noindex_ok": ["/topic/*"],
+  "draft_ok": [],
+  "accepted": [{ "check": "image-alt", "page": "/", "text": "pattern.webp", "why": "decoration only" }]
+}
